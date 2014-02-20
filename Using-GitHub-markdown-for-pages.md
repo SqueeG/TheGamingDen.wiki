@@ -14,5 +14,5 @@ Let me explain...
 > h4, h5, h6 ... etc are simply created by MOAR POUND SIGNZ. Don't go crazy, most are unnecessary.
 
 ***
-
+[An example link](https://github.com/SqueeG/TheGamingDen/wiki/Home/)
 More stuff here
