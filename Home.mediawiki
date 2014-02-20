@@ -1,1 +1,1 @@
-created for : [https://github.com/SqueeG/TheGamingDen/wiki/Using-GitHub-markdown-for-pages |The Gaming Den forums]
+created for : [https://github.com/SqueeG/TheGamingDen/wiki/Using-GitHub-markdown-for-pages The Gaming Den forums]
