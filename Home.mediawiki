@@ -1,6 +1,7 @@
 created for : [https://github.com/SqueeG/TheGamingDen/wiki/Using-GitHub-markdown-for-pages The Gaming Den forums]
 
 ==A brief explanation==
+* Click this to go to the [https://github.com/SqueeG/TheGamingDen/wiki/TGD-Index index page].
 The Den has ideas, a new idea was to make a central resource for new comers to browse through in order to help fully understand the "typical Dennizen's view on RPing".
 
 I think that's a solid idea.
@@ -12,7 +13,7 @@ Making pages is pretty easy.
 After clicking the good ol' "new page" button up top, you are brought to a screen to create a new page!
 Here you can choose to use various ways of "marking up" your page.
 ===Default markup===
-*Recommended for people new to this.*
+''Recommended for people new to this.''
 The default is GitHub's flavor of "MarkUp". Which is VERY simple and even has buttons to help you insert stuff! Yay!
 ==="Wiki" markup===
 There is also the choice of "MediaWiki" markup. This is what is used on wikipedia and a billion jillion other wikis across the webosphere. It is also a solid choice, but you should probably have prior knowledge on it's use, because there are no fancy dancy buttons to auto-insert anything for you. :/
