@@ -1,4 +1,4 @@
-created for : [https://github.com/SqueeG/TheGamingDen/wiki/Using-GitHub-markdown-for-pages The Gaming Den forums]
+created for : [http://tgdmb.com The Gaming Den forums]
 * Click this to go to the [https://github.com/SqueeG/TheGamingDen/wiki/TGD-Index index page].
 
 ==A brief explanation==
