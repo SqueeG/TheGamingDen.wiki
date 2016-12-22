@@ -2,7 +2,9 @@
 
 -[Angelfromanotherpin](http://tgdmb.com/profile.php?mode=viewprofile&u=181)
 
-![](http://i.imgur.com/ZsJdnFh.png)
+![](https://github.com/SqueeG/TheGamingDen/raw/master/pics/tgd_ossr_derpg_01.png)
+
+[image source](http://i.imgur.com/ZsJdnFh.png)
 
 A lot of text has been processed regarding the influence that Vance's Dying Earth stories have had on D&D and fantasy, and I'm not going to particularly try to add to that here. If you'd like to know more about the stories, [this](http://ferretbrain.com/articles/article-905) is a pretty good overview of them. This is about the 2001 Pelgrane Press RPG.
 
