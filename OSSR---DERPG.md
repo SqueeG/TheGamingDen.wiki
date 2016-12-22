@@ -25,7 +25,9 @@ Page 5 is contents and complete credits. Vance is listed as 'consultation and in
 
 
 **1: Getting Started**
-![](http://i.imgur.com/gOzB5Pz.jpg)
+![](https://github.com/SqueeG/TheGamingDen/raw/master/pics/tgd_ossr_derpg_02.jpg)
+
+[image source](http://i.imgur.com/gOzB5Pz.jpg)
 
 Ostensibly [i]'a rules overview for novices and veterans alike. Essential for cogent discussion, yet perforce cursory and plagued by a rebarbative generality,'[/i] this chapter is, in reality, a mess. It attempts to introduce general RPG concepts to new players, and specific-to-this-game concepts to veteran players, and is not good at either.
 
@@ -70,7 +72,9 @@ There's a lot of implication that the game is about the kind of activities seen 
 On the other hand, if that isn't the intended core experience, there's no indication what might be instead. You can read the front, back, and first chapter of this book and not have any idea what you're supposed to [i]do[/i] in the game except 'pratfall, maybe?'
 
 Compare the very first sentences from the D&D 3e PHB:
-![](http://i.imgur.com/wfX0hJQ.png)
+![](https://github.com/SqueeG/TheGamingDen/raw/master/pics/tgd_ossr_derpg_03.png)
+
+[image source](http://i.imgur.com/wfX0hJQ.png)
 [i]Boom. Premise established.[/i]
 
 This has not been a good start. Up next is Characters.
@@ -78,8 +82,9 @@ This has not been a good start. Up next is Characters.
 [hr]
 
 **2: Character**
+![](https://github.com/SqueeG/TheGamingDen/raw/master/pics/tgd_ossr_derpg_04.jpg)
 
-![](http://i.imgur.com/OOue5x3.jpg)
+[image source](http://i.imgur.com/OOue5x3.jpg)
 
 This chapter begins by telling the reader that sometimes the book uses obscure or overly-elaborate language, to emulate the source material, and they shouldn't be afraid to [consult a dictionary](http://i.imgur.com/Xo01CTE.png). Vance was actually really good at using his style to be comprehensible despite convoluted and/or arcane wordage, and if Laws wasn't confident that he had that talent, it would have been better and more professional to prioritize communicating with the audience over amusing himself with wordplay. Especially since the book is peppered with quotes from the source material anyway, which serve as examples.
 
@@ -100,8 +105,9 @@ A few last points:
 
 
 **3: Essential Rules**
+![](https://github.com/SqueeG/TheGamingDen/raw/master/pics/tgd_ossr_derpg_05.png)
 
-![](http://i.imgur.com/3MoowMp.png)
+[image source](http://i.imgur.com/3MoowMp.png)
 
 Great Googly Moogly, this chapter actually opens with a fucking tribute to rule zero, or as it's called here 'The Overarching Rule of Efficacious Blandishment,' although I'm going to call it 'The Omnipresent Inveigling Fellatio,' or OIF for short. The book even fucking tells you to use the OIF to make Oberoni defenses of this game on the internet. I think it's meant to be a joke, but I don't think it was supposed to be in such bad taste as it is.
 
@@ -116,8 +122,9 @@ Chapter Three: not bad, except for the OIF bullshit. Up next is Abilities in Pra
 [hr]
 
 **4: Abilities in Practice**
+![](https://github.com/SqueeG/TheGamingDen/raw/master/pics/tgd_ossr_derpg_06.jpg)
 
-![](http://i.imgur.com/I6cA9ND.jpg)
+[image source](http://i.imgur.com/I6cA9ND.jpg)
 
 This chapter opens with one of the three 'sidebars' that got Peter Freeman's name on the cover, and I am disappoint. First, it's not actually a sidebar, it's the main text on the title page of chapter four. Second, it's a completely unmemorable and apropos-of-nothing flash fiction. It serves no purpose, and its use here is inconsistent with previous chapter opening text. At a guess, it's to add more Dying Earth flavor to the book, but why you'd give someone an author credit to fart out some DE-evoking text when you plainly have license to (and do) quote the actual source material at will is beyond me.
 
